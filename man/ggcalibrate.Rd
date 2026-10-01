@@ -10,8 +10,10 @@ ggcalibrate(
   y = NULL,
   n_knots = 5,
   ci_level = 0.95,
-  smooth_method = "loess",
-  smooth_span = 0.75
+  alpha_level = 0.25,
+  actuals = FALSE,
+  smooth_method = NULL,
+  smooth_span = NULL
 )
 }
 \arguments{
@@ -25,9 +27,13 @@ ggcalibrate(
 
 \item{ci_level}{Confidence interval of the curve (default = 0.95).}
 
-\item{smooth_method}{Smoothing method for geom_smooth. Options: "loess", "lm", "glm", "gam". Default is "loess"}
+\item{alpha_level}{Transparency (alpha) of the shaded confidence interval (default = 0.25).}
 
-\item{smooth_span}{Span parameter for loess smoothing, controls the degree of smoothing (default = 0.75). Lower values = less smooth}
+\item{actuals}{Logical, whether to also plot the actual events (0 or 1) against the predictions as short vertical marks, like a rug plot, at 0 and 1 (default = FALSE).}
+
+\item{smooth_method}{Deprecated and ignored. The curves are no longer drawn with geom_smooth().}
+
+\item{smooth_span}{Deprecated and ignored. The curves are no longer drawn with geom_smooth().}
 }
 \value{
 a ggplot
@@ -35,13 +41,16 @@ a ggplot
 \description{
 ggcalibrate plots the stats::predicted events against the actual event rate
 }
+\details{
+The calibration curve for each model is a logistic regression of the outcome on a restricted cubic spline of the predicted probability. The confidence interval is calculated from the standard error of that fit on the log-odds scale and back-transformed, so it is bounded by 0 and 1.
+}
 \examples{
 # Quick example with subset of data
 data(data_risk)
 data_subset <- data_risk[1:100, ]  # Use first 100 rows for speed
 complete_cases <- complete.cases(data_subset)
 data_clean <- data_subset[complete_cases, ]
-y <- data_clean$outcome 
+y <- data_clean$outcome
 x1 <- data_clean$baseline
 x2 <- data_clean$new
 output <- ggcalibrate(x1, x2, y, n_knots = 3, ci_level = 0.95)
@@ -51,9 +60,15 @@ output <- ggcalibrate(x1, x2, y, n_knots = 3, ci_level = 0.95)
 data(data_risk)
 complete_cases <- complete.cases(data_risk)
 data_clean <- data_risk[complete_cases, ]
-y <- data_clean$outcome 
+y <- data_clean$outcome
 x1 <- data_clean$baseline
 x2 <- data_clean$new
-output <- ggcalibrate(x1, x2, y, n_knots = 5, ci_level = 0.95) 
+output <- ggcalibrate(x1, x2, y, n_knots = 5, ci_level = 0.95)
+
+# Show the actual events and a darker confidence interval
+output <- ggcalibrate(x1, x2, y, alpha_level = 0.5, actuals = TRUE)
 }
+}
+\seealso{
+[ggcalibrate_BA()] for the same curves plotted as deviations from perfect calibration.
 }

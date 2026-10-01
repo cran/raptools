@@ -1,9 +1,9 @@
-97da298095da1953440375319646ae09 *DESCRIPTION
-561662e165f48c907e8100667c640114 *NAMESPACE
-b71f5b9692126063e3a8fc0199d56cc2 *NEWS.md
-f40ebd8e18027f38a59883501b0bf51e *R/raptools.R
+20b70e2c4fd480526ac691e2a16a5935 *DESCRIPTION
+67acd4738fef3eab7c736fccd5a09a86 *NAMESPACE
+46cb67cfaf0b1cbb0e994a8a183d58b4 *NEWS.md
+56978f6fde449b868efe4000147885f3 *R/raptools.R
 7f1b3977d15fef0bc8ae547e437f822e *R/raptools_data.R
-5e96e39a17ff61c9a610051193173949 *README.md
+3496bf927d8aa1fff2d5cd52971c8cf5 *README.md
 d351027b03c0bef4523f8b53b6d72340 *data/data_class.rda
 2a2fe9faade9b6f8e61cb2d2fc2aa479 *data/data_risk.rda
 0a1c944e1f0f359198d090ccf0a7b12e *inst/extdata/fit_example
@@ -14,7 +14,10 @@ ad1bbfb2be72c11f8c1d0fb6f6ea10f5 *man/data_class.Rd
 7d0b38adf57149ecdc2696e13792d341 *man/data_risk.Rd
 70d8eb1159b328e40d87b0a0f4459bb0 *man/extractCI.Rd
 3cf8865df5109d760dd9da7ca7f6e777 *man/extract_NRI_CI.Rd
-ef28f1d1b7a5f35cf2d590286b0992c8 *man/figures/README-ggcalibrate-1.png
+3b015d1baf2a2d4e5de004ba98643972 *man/figures/README-ggcalibrate-1.png
+e2debfd4abe7d6c80614fcdc1b85b247 *man/figures/README-ggcalibrate_BA-1.png
+a1156e6b2cdebaefde04a790c8faf166 *man/figures/README-ggcalibrate_BA_zoom-1.png
+ddf33d6e177786c9a91365dbf80e8692 *man/figures/README-ggcalibrate_actuals-1.png
 836bc372ec8013163d6c41e1f3c293dc *man/figures/README-ggcalibrate_original-1.png
 965e41326746d26edba29e2b971c18b0 *man/figures/README-ggcontribute-1.png
 404dfe1f231b4171beb5ecea1caf75c5 *man/figures/README-ggdecision-1.png
@@ -23,7 +26,8 @@ ef28f1d1b7a5f35cf2d590286b0992c8 *man/figures/README-ggcalibrate-1.png
 a81305794ab98ab895f3c95147aaebb0 *man/figures/README-ggroc-1.png
 f5c6916b452efe9f7b3f3b9624bc54c3 *man/figures/README-pressure-1.png
 0024bfdb994e8f3efeef1320ddb1987d *man/figures/logo.png
-5a368ce5e5f8f2d44fdc6960090ab435 *man/ggcalibrate.Rd
+7a76d5e0d49d783dfa6e306a457142ab *man/ggcalibrate.Rd
+27e4e3b8a96c9c1734b925a3781e4196 *man/ggcalibrate_BA.Rd
 f06d279bdfa7d7fd23ed9c2fc8a0f922 *man/ggcalibrate_original.Rd
 a4bc74390d622659700a244cc2b20f91 *man/ggcontribute.Rd
 d23b1bdc8e65417d9403b39c25a29aed *man/ggdecision.Rd
